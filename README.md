@@ -1,54 +1,33 @@
-<img src="src/banner.png">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="src/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="src/banner-light.png">
+  <img alt="Mauricio Alvarado" src="src/banner-dark.png">
+</picture>
 
-<h4 align="center">
+Hi! I'm a full stack developer and Artificial Intelligence Engineer from ESCOM. I started programming at 16 at CECyT 9, and for the past several years I've been building products end to end: SaaS platforms, internal business systems, process automation, and AI agents, from the data model to production.
 
-👋 Hi! I’m a Full Stack Developer passionate about technology, innovation, and continuous learning. My journey began at 16 when I studied programming at CECyT 9. Later, I pursued a degree in Artificial Intelligence Engineering at ESCOM, where I delved into algorithms, Machine Learning, Computer Vision, and Natural Language Processing.
+### 🧰 Stack
 
-💻 With experience in building web and mobile applications, I’ve worked on advanced HR systems with biometric and geolocation features, process automation platforms with RPA and AI, and custom solutions like financial management tools. I enjoy tackling complex problems, crafting efficient solutions, and collaborating on impactful projects.
+- **Languages:** Python, JavaScript, TypeScript, Dart, Java, Kotlin, C++
+- **Frontend:** React, Tailwind, Astro
+- **Backend:** Django, FastAPI, GraphQL, REST, Celery, Node.js
+- **Databases:** PostgreSQL, MySQL, MongoDB, Redis
+- **Mobile:** Flutter, Android
+- **Architecture and cloud:** multi-service backends, async workers, Docker, Kubernetes, AWS, Azure, Cloudflare, CI/CD, observability
+- **AI:** LLM agents and tools, computer vision, NLP, RPA, PyTorch, OpenCV
+- **Developer tooling:** code generation from data models, VS Code extensions
 
-🎮 In my free time, I explore emerging technologies, produce music, game, and stay active. I’m always looking for new challenges that inspire growth and creativity.
+### 🎮 On the side
 
-📂 Check out my portfolio: <a href="https://maualvarado43.github.io/">https://maualvarado43.github.io/</a>
+I've built my own tools for my daily workflow, like VS Code extensions and a UML editor. I also make game mods and Minecraft plugins, produce music, and practice competitive programming.
 
-</h4>
+📂 Take a look at my [portfolio](https://maualvarado43.github.io/).
 
 <hr />
 
-<div align="center">
-<h3 align="center">Connect with me:</h3>
 <p align="center">
-<a href="https://twitter.com/RavenAlpha69" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="x" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/maualvarado43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mau.alvalop43" height="30" width="40" /></a>
-<a href="https://instagram.com/mau.alvalop43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="maualvarado43" height="30" width="40" /></a>
-<a href="https://www.codechef.com/users/itsraidenxx" target="blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.1.0/icons/codechef.svg" alt="itsraidenxx" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/itsraidenxx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="itsraidenxx" height="30" width="40" /></a>
-<a href="https://codeforces.com/profile/itsraidenxx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="itsraidenxx" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/itsraidenxx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="itsraidenxx" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/maualvarado43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+<a href="https://instagram.com/mau.alvalop43" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="40" /></a>
+<a href="https://www.hackerrank.com/itsraidenxx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hackerrank" height="30" width="40" /></a>
+<a href="https://codeforces.com/profile/itsraidenxx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="codeforces" height="30" width="40" /></a>
 </p>
-</div>
-
-<hr />
-
-<div align="center">
-<h3 align="center">Languages and Tools I use:</h3>
-
-  [![My Skills](https://skillicons.dev/icons?i=python,java,kotlin,ruby,php,c,cpp,cs,dart,matlab,javascript,ts,html,css)](https://skillicons.dev)
-
-  [![My Skills](https://skillicons.dev/icons?i=git,github,vscode,visualstudio,figma,docker,linux,nginx,aws,googlecloud,cloudflare,sentry)](https://skillicons.dev)
-
-  [![My Skills](https://skillicons.dev/icons?i=django,flask,nodejs,react,sass,flutter,graphql,pytorch,opencv,sklearn)](https://skillicons.dev)
-
-  [![My Skills](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb)](https://skillicons.dev)
-</div>
-
-<hr />
-
-<div align="center">
-<h3 align="center">My GitHub Stats:</h3>
-<a href="https://github.com/MauAlvarado43">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api?username=MauAlvarado43" />
-</a>
-<a href="https://github.com/MauAlvarado43">
-  <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=MauAlvarado43&layout=compact&langs_count=8&card_width=320" />
-</a>
-</div>
